@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lose It Fast | 30 Day Weight Loss Program</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+font-family:Inter,Arial,sans-serif;
+background:#050505;
+color:white;
+
+}
+
+
+.container{
+
+width:90%;
+max-width:1200px;
+margin:auto;
+
+}
+
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:30px 0;
+
+}
+
+
+.logo{
+
+font-size:32px;
+font-weight:900;
+letter-spacing:3px;
+
+}
+
+
+.logo span{
+
+color:#ff1a1a;
+
+}
+
+
+
+.btn{
+
+background:#ff1a1a;
+color:white;
+padding:16px 35px;
+border-radius:50px;
+font-weight:800;
+text-decoration:none;
+display:inline-block;
+transition:.3s;
+
+}
+
+
+.btn:hover{
+
+transform:scale(1.05);
+background:#ff3333;
+
+}
+
+
+
+
+.hero{
+
+min-height:90vh;
+display:flex;
+align-items:center;
+
+background:
+linear-gradient(90deg,#050505 35%,transparent),
+url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438")
+center/cover;
+
+}
+
+
+
+.hero h1{
+
+font-size:75px;
+font-weight:900;
+line-height:1.05;
+
+}
+
+
+.hero h1 span{
+
+color:#ff1a1a;
+
+}
+
+
+
+.hero p{
+
+max-width:650px;
+font-size:21px;
+color:#aaa;
+line-height:1.6;
+margin:30px 0;
+
+}
+
+
+
+section{
+
+padding:90px 0;
+
+}
+
+
+
+.title{
+
+font-size:45px;
+font-weight:900;
+text-align:center;
+margin-bottom:50px;
+
+}
+
+
+
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+
+
+
+.card{
+
+background:#111;
+border:1px solid #222;
+border-radius:25px;
+padding:35px;
+transition:.4s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+border-color:#ff1a1a;
+
+}
+
+
+
+.card p{
+
+color:#aaa;
+margin-top:15px;
+line-height:1.6;
+
+}
+
+
+
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+
+}
+
+
+
+.stat{
+
+background:#111;
+border:1px solid #222;
+border-radius:25px;
+padding:35px;
+text-align:center;
+
+}
+
+
+
+.stat h2{
+
+font-size:45px;
+color:#ff1a1a;
+
+}
+
+
+
+
+.hidden{
+
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+
+}
+
+
+
+.show{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+
+
+
+.offer{
+
+background:#111;
+border:2px solid #ff1a1a;
+border-radius:35px;
+padding:60px;
+text-align:center;
+
+}
+
+
+
+.price{
+
+font-size:90px;
+font-weight:900;
+color:#ff1a1a;
+
+}
+
+
+
+@media(max-width:700px){
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.title{
+
+font-size:35px;
+
+}
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<header>
+
+
+<div class="logo">
+
+LOSE <span>IT FAST</span>
+
+</div>
+
+
+
+<a class="btn" href="https://paypal.me/PremyslManek/USD10" target="_blank">
+
+BUY NOW
+
+</a>
+
+
+</header>
+
+
+</div>
+
+
+
+
+
+<section class="hero">
+
+
+<div class="container">
+
+
+<h1>
+
+LOSE WEIGHT.<br>
+BUILD BETTER<br>
+<span>HABITS.</span>
+
+</h1>
+
+
+<p>
+
+A simple 30-day beginner weight loss program designed to help you create healthier habits and transform your lifestyle.
+
+</p>
+
+
+
+<a class="btn" href="https://paypal.me/PremyslManek/USD10" target="_blank">
+
+GET PROGRAM - $10
+
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="hidden">
+
+
+<div class="container">
+
+
+<h2 class="title">
+
+Why Choose Lose It Fast?
+
+</h2>
+
+
+<div class="stats">
+
+
+<div class="stat">
+
+<h2>30</h2>
+
+<p>Day Program</p>
+
+</div>
+
+
+
+<div class="stat">
+
+<h2>$10</h2>
+
+<p>One Time Payment</p>
+
+</div>
+
+
+
+<div class="stat">
+
+<h2>99+</h2>
+
+<p>Customers</p>
+
+</div>
+
+
+
+<div class="stat">
+
+<h2>24/7</h2>
+
+<p>Digital Access</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="hidden">
+
+
+<div class="container">
+
+
+<h2 class="title">
+
+Everything You Get
+
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+30-Day Plan
+</h3>
+
+<p>
+A complete beginner roadmap with daily actions.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Nutrition Guide
+</h3>
+
+<p>
+Simple eating habits without extreme diets.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Beginner Workouts
+</h3>
+
+<p>
+Easy home exercises for beginners.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Progress Tracker
+</h3>
+
+<p>
+Track your consistency and improvements.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section><section class="hidden">
+
+<div class="container">
+
+<h2 class="title">
+Your 30 Day Transformation
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+<h3>Week 1 - Build Foundation</h3>
+
+<p>
+✓ Drink more water<br>
+✓ Walk 20-30 minutes daily<br>
+✓ Eat more protein<br>
+✓ Add vegetables<br>
+✓ Improve sleep<br><br>
+
+Workout:<br>
+10 Squats<br>
+5 Push-ups<br>
+20 Second Plank
+</p>
+
+</div>
+
+
+
+<div class="card">
+<h3>Week 2 - Better Nutrition</h3>
+
+<p>
+✓ Plan your meals<br>
+✓ Reduce sugary drinks<br>
+✓ Eat slowly<br>
+✓ Stay consistent<br>
+✓ Track progress
+</p>
+
+</div>
+
+
+
+<div class="card">
+<h3>Week 3 - Build Strength</h3>
+
+<p>
+Squats: 3×12<br>
+Push-ups: 3×10<br>
+Plank: 3×30 seconds<br>
+Walking: 30 minutes
+</p>
+
+</div>
+
+
+
+<div class="card">
+<h3>Week 4 - Keep Results</h3>
+
+<p>
+✓ Continue healthy habits<br>
+✓ Keep exercising<br>
+✓ Review progress<br>
+✓ Stay disciplined
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="hidden">
+
+<div class="container">
+
+<h2 class="title">
+Example Testimonials
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"Simple plan and easy to follow. Great for beginners."
+<br><br>
+- Sarah M.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"Helped me create better daily habits."
+<br><br>
+- James R.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"The structure kept me motivated."
+<br><br>
+- Emily T.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>★★★★☆</h3>
+
+<p>
+"Good workouts and useful nutrition tips."
+<br><br>
+- Daniel K.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>★★★★★</h3>
+
+<p>
+"Very simple and beginner friendly program."
+<br><br>
+- Michael P.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="hidden">
+
+<div class="container">
+
+<h2 class="title">
+Frequently Asked Questions
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+How does it work?
+</h3>
+
+<p>
+You receive a 30-day beginner program with workouts, nutrition tips and progress tracking.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Do I need a gym?
+</h3>
+
+<p>
+No. The workouts can be completed at home.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+When will I receive it?
+</h3>
+
+<p>
+After payment verification, the program will be sent by email.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Is it beginner friendly?
+</h3>
+
+<p>
+Yes. It is designed for people starting their fitness journey.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="hidden">
+
+
+<div class="container">
+
+
+<div class="offer">
+
+
+<h2>
+LOSE IT FAST
+</h2>
+
+
+<h3>
+30-Day Beginner Weight Loss Program
+</h3>
+
+
+
+<div class="price">
+$10
+</div>
+
+
+
+<p>
+One-time payment • Digital Program
+</p>
+
+
+
+<a class="btn"
+href="https://paypal.me/PremyslManek/USD10"
+target="_blank">
+
+PAY $10 NOW
+
+</a>
+
+
+<br><br>
+
+
+
+<a class="btn"
+href="mailto:premyslmanek2006@gmail.com?subject=Lose%20It%20Fast%20Payment&body=Hello%20Lose%20It%20Fast%20Team,%0A%0AI%20have%20completed%20the%20payment%20for%20the%2030-Day%20Weight%20Loss%20Program.%0A%0AMy%20name:%0A%0APlease%20send%20me%20my%20PDF%20program.%0A%0AThank%20you!">
+
+I PAID - SEND PROGRAM
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer style="
+padding:50px;
+text-align:center;
+color:#777;
+">
+
+LOSE IT FAST © 2026
+
+</footer>
+
+
+
+
+
+<script>
+
+
+const observer = new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+
+document.querySelectorAll(".hidden").forEach((el)=>{
+
+observer.observe(el);
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>
